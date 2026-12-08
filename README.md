@@ -8,7 +8,7 @@
 
 [![Portfólio](https://img.shields.io/badge/🌐_Portfólio-sachit--portfolio.vercel.app-1a1917?style=for-the-badge&logo=vercel&logoColor=white)](https://sachin-portfoli.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-felipe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/márcio-felipe-80a753449)
-[![E-mail](https://img.shields.io/badge/✉️_E--mail-felipe.ribeiro.coleti@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+[![E-mail](https://img.shields.io/badge/✉️_E--mail-felipe.ribeiro.coleti@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipe.ribeiro.coleti@gmail.com)
 
 <br/>
 
