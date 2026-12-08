@@ -91,9 +91,9 @@ available: true,
 
 [![Portfólio](https://img.shields.io/badge/🌐_Portfólio-1a1917?style=for-the-badge&logo=vercel&logoColor=white)](https://sachit-portfolio.vercel.app)
 [![GitHub](https://img.shields.io/badge/🐙_GitHub-feliperibeiro6-1a1917?style=for-the-badge&logo=github&logoColor=white)](https://github.com/feliperibeiro6)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-sachit1751-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle)
-[![E-mail](https://img.shields.io/badge/✉️_E--mail-sachit1751@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![Instagram](https://img.shields.io/badge/📷_Instagram-sachit2097-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sachit2097)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-sachit1751-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/márcio-felipe-80a753449)
+[![E-mail](https://img.shields.io/badge/✉️_E--mail-sachit1751@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipe.ribeiro.coleti@gmail.com)
+[![Instagram](https://img.shields.io/badge/📷_Instagram-indesponivel-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sachit2097)
 
 </div>
 
